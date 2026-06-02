@@ -15,9 +15,12 @@ list_of_files = [
     "config/config.yaml",
     "dvc.yaml",
     "param.yaml",
-    "requirements.txt"
+    "requirements.txt",
     "setup.py",
-    "research/trials.ipynb"
+    "research/trials.ipynb",
+    "templates/index.html",
+    "setup.py"
+    
 ]
 for filepath in list_of_files:
     filepath = Path(filepath)
